@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Whale's Watch — Time Defines Excellence | Luxury Watch Store India</title>
+  <meta name="description" content="Whale's Watch is India's premier luxury watch destination. Shop Rolex, Omega, Patek Philippe, TAG Heuer, and more. Free shipping, secure payment, and authentic timepieces.">
+  <meta name="keywords" content="luxury watches India, buy watches online, Rolex India, Omega watches, premium watches, Whale's Watch">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://whaleswatch.in/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://whaleswatch.in/">
+  <meta property="og:title" content="Whale's Watch — Time Defines Excellence">
+  <meta property="og:description" content="India's premier luxury watch destination. Authentic timepieces from the world's finest brands.">
+  <meta property="og:image" content="images/hero_watches.jpg">
+  <meta property="og:locale" content="en_IN">
+  <meta property="og:site_name" content="Whale's Watch">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Whale's Watch — Time Defines Excellence">
+  <meta name="twitter:description" content="India's premier luxury watch destination.">
+  <meta name="twitter:image" content="images/hero_watches.jpg">
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Store",
+    "name": "Whale's Watch",
+    "description": "Premium luxury watch store in India",
+    "url": "https://whaleswatch.in",
+    "telephone": "+91-9876543890",
+    "email": "whalewatch@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "123 Marine Drive",
+      "addressLocality": "Mumbai",
+      "addressRegion": "Maharashtra",
+      "postalCode": "400001",
+      "addressCountry": "IN"
+    },
+    "openingHours": "Mo-Sa 10:00-21:00",
+    "priceRange": "₹₹₹₹"
+  }
+  </script>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>⌚</text></svg>">
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+</head>
+<body data-page="home">
+
+<!-- Loading Screen -->
+<div id="loading-screen">
+  <div class="loader-logo">⌚ WHALE'S WATCH</div>
+  <div class="loader-bar"><div class="loader-progress"></div></div>
+  <p style="font-size:0.75rem;color:rgba(138,134,128,0.6);letter-spacing:2px;text-transform:uppercase;margin-top:8px;">Loading Excellence...</p>
+</div>
+
+<!-- Scroll Progress -->
+<div id="scroll-progress"></div>
+
+<!-- Page Transition -->
+<div id="page-transition"></div>
+
+<!-- Background Canvas -->
+<canvas id="bg-canvas" style="position:fixed;inset:0;z-index:0;pointer-events:none;opacity:0.6;"></canvas>
+
+<!-- ========================= NAVIGATION ========================= -->
+<nav id="navbar" aria-label="Main Navigation">
+  <a href="index.html" class="nav-logo" aria-label="Whale's Watch Home">
+    <div class="logo-icon">⌚</div>
+    <div>
+      <span class="logo-text">Whale's Watch</span>
+      <span class="logo-sub">LUXURY TIMEPIECES</span>
+    </div>
+  </a>
+
+  <div class="nav-search">
+    <input type="search" placeholder="Search watches..." id="nav-search-input" aria-label="Search watches">
+    <i class="fas fa-search search-icon" aria-hidden="true"></i>
+  </div>
+
+  <ul class="nav-links" id="nav-links-list">
+    <li><a href="index.html" data-page="home" class="active"><i class="fas fa-home" aria-hidden="true"></i> Home</a></li>
+    <li><a href="products.html" data-page="products"><i class="fas fa-watch" aria-hidden="true"></i> Products</a></li>
+    <li><a href="about.html" data-page="about"><i class="fas fa-info-circle" aria-hidden="true"></i> About</a></li>
+    <li><a href="contact.html" data-page="contact"><i class="fas fa-envelope" aria-hidden="true"></i> Contact</a></li>
+    <li><a href="signin.html" class="nav-btn-signin" data-page="signin">Sign In</a></li>
+    <li><a href="signup.html" class="nav-btn-signup" data-page="signup">Sign Up</a></li>
+  </ul>
+
+  <div class="nav-utils">
+    <button class="nav-icon-btn" id="wishlist-btn" aria-label="Wishlist" title="Wishlist">
+      <i class="fas fa-heart" aria-hidden="true"></i>
+      <span class="nav-badge" id="wish-badge">0</span>
+    </button>
+    <button class="nav-icon-btn" id="cart-btn" aria-label="Shopping Cart" title="Cart">
+      <i class="fas fa-shopping-bag" aria-hidden="true"></i>
+      <span class="nav-badge" id="cart-badge">0</span>
+    </button>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ========================= HERO ========================= -->
+<section id="hero" aria-label="Hero Section">
+  <div class="hero-bg"></div>
+
+  <!-- Watch Split Animation -->
+  <div class="hero-watches" aria-hidden="true">
+    <div class="watch-split-container">
+      <div class="watch-item watch-left">
+        <img src="images/watch_02.jpg" alt="Omega Seamaster luxury watch" loading="eager">
+      </div>
+      <div class="watch-item watch-center">
+        <img src="images/watch_01.jpg" alt="Rolex Submariner luxury watch" loading="eager">
+      </div>
+      <div class="watch-item watch-right">
+        <img src="images/watch_03.jpg" alt="Patek Philippe luxury watch" loading="eager">
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-overlay"></div>
+
+  <div class="hero-content">
+    <div class="hero-eyebrow">
+      <i class="fas fa-gem" aria-hidden="true"></i>
+      Premium Luxury Collection 2026
+    </div>
+    <h1 class="hero-title">
+      <span class="line1">Whale's</span>
+      <span class="line2">Watch</span>
+    </h1>
+    <p class="hero-tagline">"Time Defines Excellence."</p>
+    <p class="hero-description">
+      Discover the world's most prestigious timepieces, curated for connoisseurs who demand nothing but perfection. Every second, redefined.
+    </p>
+    <div class="hero-cta-group">
+      <button class="btn-primary" id="order-now-btn">
+        <i class="fas fa-shopping-bag" aria-hidden="true"></i> Order Now
+      </button>
+      <a href="products.html" class="btn-secondary">
+        <i class="fas fa-watch" aria-hidden="true"></i> View Collection
+      </a>
+    </div>
+  </div>
+
+  <div class="hero-scroll-hint" aria-hidden="true">
+    <div class="scroll-mouse"><div class="scroll-dot"></div></div>
+    <span class="scroll-text">Scroll</span>
+  </div>
+</section>
+
+<!-- ========================= OFFERS ========================= -->
+<section id="offers" aria-label="Promotional Offers">
+  <h2 class="section-title reveal">Exclusive <span class="accent">Offers</span></h2>
+  <p class="section-subtitle reveal">Limited-time deals crafted for the discerning collector.</p>
+  <div class="offers-grid">
+    <div class="offer-card reveal reveal-delay-1">
+      <div class="offer-tag">Hot</div>
+      <div class="offer-icon">🔥</div>
+      <span class="offer-badge">40% OFF</span>
+      <p class="offer-label">On Select Collections</p>
+    </div>
+    <div class="offer-card reveal reveal-delay-2">
+      <div class="offer-icon">🚚</div>
+      <span class="offer-badge">Free</span>
+      <p class="offer-label">Shipping Across India</p>
+    </div>
+    <div class="offer-card reveal reveal-delay-3">
+      <div class="offer-icon">🔒</div>
+      <span class="offer-badge">100%</span>
+      <p class="offer-label">Secure Payment</p>
+    </div>
+    <div class="offer-card reveal reveal-delay-4">
+      <div class="offer-icon">↩️</div>
+      <span class="offer-badge">30 Days</span>
+      <p class="offer-label">Easy Returns</p>
+    </div>
+    <div class="offer-card reveal" style="transition-delay:0.5s">
+      <div class="offer-tag">Limited</div>
+      <div class="offer-icon">⏳</div>
+      <span class="offer-badge">Today</span>
+      <p class="offer-label">Limited Time Offer</p>
+    </div>
+  </div>
+</section>
+
+<!-- ========================= MARQUEE ========================= -->
+<section id="marquee-section" aria-label="Brand Partners">
+  <div class="marquee-track">
+    <div class="marquee-inner" aria-hidden="true">
+      <span>Rolex</span><span class="marquee-dot"></span>
+      <span>Casio</span><span class="marquee-dot"></span>
+      <span>Titan</span><span class="marquee-dot"></span>
+      <span>Fossil</span><span class="marquee-dot"></span>
+      <span>Seiko</span><span class="marquee-dot"></span>
+      <span>Citizen</span><span class="marquee-dot"></span>
+      <span>Tissot</span><span class="marquee-dot"></span>
+      <span>G-Shock</span><span class="marquee-dot"></span>
+      <span>Armani Exchange</span><span class="marquee-dot"></span>
+      <span>Tommy Hilfiger</span><span class="marquee-dot"></span>
+      <span>Omega</span><span class="marquee-dot"></span>
+      <span>TAG Heuer</span><span class="marquee-dot"></span>
+      <span>Patek Philippe</span><span class="marquee-dot"></span>
+    </div>
+    <div class="marquee-inner" aria-hidden="true">
+      <span>Rolex</span><span class="marquee-dot"></span>
+      <span>Casio</span><span class="marquee-dot"></span>
+      <span>Titan</span><span class="marquee-dot"></span>
+      <span>Fossil</span><span class="marquee-dot"></span>
+      <span>Seiko</span><span class="marquee-dot"></span>
+      <span>Citizen</span><span class="marquee-dot"></span>
+      <span>Tissot</span><span class="marquee-dot"></span>
+      <span>G-Shock</span><span class="marquee-dot"></span>
+      <span>Armani Exchange</span><span class="marquee-dot"></span>
+      <span>Tommy Hilfiger</span><span class="marquee-dot"></span>
+      <span>Omega</span><span class="marquee-dot"></span>
+      <span>TAG Heuer</span><span class="marquee-dot"></span>
+      <span>Patek Philippe</span><span class="marquee-dot"></span>
+    </div>
+  </div>
+</section>
+
+<!-- ========================= FEATURED PRODUCTS ========================= -->
+<section id="featured-products" aria-label="Featured Products">
+  <h2 class="section-title reveal">Featured <span class="accent">Timepieces</span></h2>
+  <p class="section-subtitle reveal">Handpicked masterpieces from the world's finest ateliers.</p>
+  <div class="products-grid" id="featured-products-grid">
+    <!-- Rendered by JS -->
+  </div>
+  <div style="text-align:center;margin-top:40px;" class="reveal">
+    <a href="products.html" class="btn-primary" style="display:inline-flex;align-items:center;gap:8px;">
+      <i class="fas fa-th-large" aria-hidden="true"></i> View All 20 Watches
+    </a>
+  </div>
+</section>
+
+<!-- ========================= FOOTER ========================= -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="logo">⌚ Whale's Watch</div>
+      <p>India's premier destination for luxury timepieces. Authenticity, elegance, and excellence — curated for the discerning connoisseur since 2020.</p>
+      <div class="social-links">
+        <a href="https://www.instagram.com/simplynallu?utm_source=qr&igsh=NjNmNTN1OWp5Y3M=" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Instagram">
+          <i class="fab fa-instagram" aria-hidden="true"></i>
+        </a>
+        <a href="mailto:whalewatch@gmail.com" class="social-link" aria-label="Email">
+          <i class="fas fa-envelope" aria-hidden="true"></i>
+        </a>
+        <a href="tel:+919876543890" class="social-link" aria-label="Phone">
+          <i class="fas fa-phone" aria-hidden="true"></i>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Terms &amp; Conditions</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Brands</h4>
+      <ul>
+        <li><a href="products.html">Rolex</a></li>
+        <li><a href="products.html">Omega</a></li>
+        <li><a href="products.html">TAG Heuer</a></li>
+        <li><a href="products.html">Patek Philippe</a></li>
+        <li><a href="products.html">Tissot</a></li>
+        <li><a href="products.html">Seiko</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col footer-contact">
+      <h4>Contact Us</h4>
+      <p><i class="fas fa-phone" aria-hidden="true"></i> +91 987654389</p>
+      <p><i class="fas fa-envelope" aria-hidden="true"></i> whalewatch@gmail.com</p>
+      <p><i class="fas fa-map-marker-alt" aria-hidden="true"></i> 123 Marine Drive, Mumbai 400001</p>
+      <p><i class="fas fa-clock" aria-hidden="true"></i> Mon–Sat: 10AM – 9PM</p>
+    </div>
+  </div>
+  <div class="gradient-divider"></div>
+  <div class="footer-bottom">
+    <p>© 2026 Whale's Watch. All rights reserved. Crafted with ❤️ for luxury enthusiasts across India.</p>
+  </div>
+</footer>
+
+<!-- Product Modal -->
+<div class="modal-overlay" id="product-modal" role="dialog" aria-modal="true" aria-label="Product Details">
+  <div class="modal-box">
+    <div class="modal-header">
+      <img class="modal-img" src="" alt="Product image" loading="lazy">
+      <button class="modal-close" aria-label="Close modal"><i class="fas fa-times" aria-hidden="true"></i></button>
+    </div>
+    <div class="modal-body">
+      <div class="modal-brand"></div>
+      <div class="modal-name"></div>
+      <div class="modal-specs">
+        <h5>Specifications</h5>
+        <table class="spec-table"><tbody></tbody></table>
+      </div>
+      <div class="modal-specs">
+        <h5>Key Features</h5>
+        <ul class="modal-features-list" style="list-style:none;padding:0;font-size:0.84rem;color:var(--text-secondary);line-height:1.8;"></ul>
+      </div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px;font-size:0.83rem;">
+        <div><span style="color:var(--text-secondary);display:block;margin-bottom:2px;">Material</span><span class="modal-material" style="color:var(--text-primary);font-weight:500;"></span></div>
+        <div><span style="color:var(--text-secondary);display:block;margin-bottom:2px;">Warranty</span><span class="modal-warranty" style="color:var(--text-primary);font-weight:500;"></span></div>
+      </div>
+      <div class="modal-avail">In Stock — Ships within 3–5 Business Days</div>
+      <div class="modal-price"></div>
+      <button class="modal-add-cart">Add to Cart 🛒</button>
+    </div>
+  </div>
+</div>
+
+<!-- Toast Container -->
+<div id="toast-container" aria-live="polite"></div>
+
+<!-- Back to Top -->
+<button id="back-to-top" aria-label="Back to top" title="Back to top">
+  <i class="fas fa-chevron-up" aria-hidden="true"></i>
+</button>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>

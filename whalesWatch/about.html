@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us — Whale's Watch | Our Story & Mission</title>
+  <meta name="description" content="Learn about Whale's Watch — India's premier luxury watch store. Our story, mission, and commitment to excellence. 5,000+ happy customers and counting.">
+  <meta property="og:title" content="About — Whale's Watch">
+  <meta property="og:description" content="The story behind India's most trusted luxury watch destination.">
+  <meta property="og:image" content="images/hero_watches.jpg">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>⌚</text></svg>">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+</head>
+<body data-page="about">
+
+<div id="loading-screen">
+  <div class="loader-logo">⌚ WHALE'S WATCH</div>
+  <div class="loader-bar"><div class="loader-progress"></div></div>
+</div>
+<div id="scroll-progress"></div>
+<div id="page-transition"></div>
+<canvas id="bg-canvas" style="position:fixed;inset:0;z-index:0;pointer-events:none;opacity:0.4;"></canvas>
+
+<!-- NAVIGATION -->
+<nav id="navbar" aria-label="Main Navigation">
+  <a href="index.html" class="nav-logo">
+    <div class="logo-icon">⌚</div>
+    <div>
+      <span class="logo-text">Whale's Watch</span>
+      <span class="logo-sub">LUXURY TIMEPIECES</span>
+    </div>
+  </a>
+  <div class="nav-search">
+    <input type="search" placeholder="Search watches..." aria-label="Search watches">
+    <i class="fas fa-search search-icon" aria-hidden="true"></i>
+  </div>
+  <ul class="nav-links" id="nav-links-list">
+    <li><a href="index.html"><i class="fas fa-home" aria-hidden="true"></i> Home</a></li>
+    <li><a href="products.html"><i class="fas fa-watch" aria-hidden="true"></i> Products</a></li>
+    <li><a href="about.html" class="active"><i class="fas fa-info-circle" aria-hidden="true"></i> About</a></li>
+    <li><a href="contact.html"><i class="fas fa-envelope" aria-hidden="true"></i> Contact</a></li>
+    <li><a href="signin.html" class="nav-btn-signin">Sign In</a></li>
+    <li><a href="signup.html" class="nav-btn-signup">Sign Up</a></li>
+  </ul>
+  <div class="nav-utils">
+    <button class="nav-icon-btn" aria-label="Wishlist"><i class="fas fa-heart" aria-hidden="true"></i><span class="nav-badge" id="wish-badge">0</span></button>
+    <button class="nav-icon-btn" aria-label="Cart"><i class="fas fa-shopping-bag" aria-hidden="true"></i><span class="nav-badge" id="cart-badge">0</span></button>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<!-- PAGE HERO -->
+<section class="page-hero" aria-label="About Page Hero">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="index.html">Home</a>
+    <span class="sep" aria-hidden="true">›</span>
+    <span aria-current="page">About Us</span>
+  </nav>
+  <h1 class="section-title">Our <span class="accent">Story</span></h1>
+  <p style="color:var(--text-secondary);max-width:500px;margin:0 auto;">A passion for precision. A commitment to excellence. A legacy of luxury.</p>
+</section>
+
+<!-- COMPANY STORY -->
+<section class="about-story" aria-label="Company Story">
+  <div class="about-text reveal-left">
+    <h2>Where <span style="background:linear-gradient(135deg,var(--gold-light),var(--gold));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;">Passion</span> Meets Precision</h2>
+    <p>
+      Founded in 2020, Whale's Watch was born from a singular obsession — to make the world's finest timepieces accessible to India's most discerning customers. We believe a watch is not merely an instrument of time; it is an extension of your identity, a statement of your values, and a legacy you pass on.
+    </p>
+    <p>
+      Our curated collection spans from the iconic Rolex Submariner to the elegant Patek Philippe Calatrava, each watch authenticated, serviced, and presented in pristine condition. Every timepiece in our collection carries a story of craftsmanship that spans centuries.
+    </p>
+    <p>
+      Our <strong style="color:var(--gold);">Vision</strong> is to be South Asia's most trusted platform for luxury horology, bridging the gap between Swiss and Japanese horological excellence and Indian connoisseurs.
+    </p>
+    <p>
+      Our <strong style="color:var(--gold);">Mission</strong> is simple: deliver an unparalleled shopping experience — authentic watches, transparent pricing in Indian Rupees, expert guidance, and world-class after-sales support.
+    </p>
+    <div style="display:flex;gap:16px;margin-top:28px;flex-wrap:wrap;">
+      <a href="products.html" class="btn-primary">
+        <i class="fas fa-watch" aria-hidden="true"></i> Browse Collection
+      </a>
+      <a href="contact.html" class="btn-secondary">
+        <i class="fas fa-comments" aria-hidden="true"></i> Get in Touch
+      </a>
+    </div>
+  </div>
+
+  <div class="about-img-wrap reveal-right">
+    <img src="images/hero_watches.jpg" alt="Premium luxury watch collection at Whale's Watch" loading="lazy">
+    <div class="about-img-overlay"></div>
+    <div style="position:absolute;bottom:24px;left:24px;right:24px;z-index:5;">
+      <div style="display:flex;gap:12px;">
+        <div style="background:rgba(15,18,25,0.85);border:1px solid var(--border-gold);border-radius:10px;padding:12px 16px;backdrop-filter:blur(10px);flex:1;text-align:center;">
+          <span style="font-family:'Space Grotesk',sans-serif;font-size:1.4rem;font-weight:800;color:var(--gold);">Est.</span>
+          <span style="display:block;font-size:0.75rem;color:var(--text-secondary);">Since 2020</span>
+        </div>
+        <div style="background:rgba(15,18,25,0.85);border:1px solid var(--border-gold);border-radius:10px;padding:12px 16px;backdrop-filter:blur(10px);flex:1;text-align:center;">
+          <span style="font-family:'Space Grotesk',sans-serif;font-size:1.4rem;font-weight:800;color:var(--gold);">100%</span>
+          <span style="display:block;font-size:0.75rem;color:var(--text-secondary);">Authentic</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ACHIEVEMENTS -->
+<section class="achievements-section" aria-label="Our Achievements">
+  <h2 class="section-title reveal">Our <span class="accent">Achievements</span></h2>
+  <p class="section-subtitle reveal">Numbers that speak louder than words.</p>
+  <div class="achievements-grid">
+    <div class="achievement-card reveal reveal-delay-1">
+      <div class="achievement-icon">😊</div>
+      <span class="achievement-num" data-target="5000" data-suffix="+">0+</span>
+      <div class="achievement-label">Happy Customers</div>
+    </div>
+    <div class="achievement-card reveal reveal-delay-2">
+      <div class="achievement-icon">⌚</div>
+      <span class="achievement-num" data-target="200" data-suffix="+">0+</span>
+      <div class="achievement-label">Watch Models</div>
+    </div>
+    <div class="achievement-card reveal reveal-delay-3">
+      <div class="achievement-icon">🏆</div>
+      <span class="achievement-num" data-target="15">0</span>
+      <div class="achievement-label">Premium Brands</div>
+    </div>
+    <div class="achievement-card reveal reveal-delay-4">
+      <div class="achievement-icon">⭐</div>
+      <span class="achievement-num" data-target="4.9" data-suffix="★">0</span>
+      <div class="achievement-label">Customer Rating</div>
+    </div>
+  </div>
+</section>
+
+<!-- STORE LOCATION -->
+<section class="store-section" aria-label="Store Location">
+  <h2 class="section-title reveal">Visit Our <span class="accent">Store</span></h2>
+  <p class="section-subtitle reveal">Experience luxury in person at our flagship showroom.</p>
+  <div class="store-grid">
+    <div class="map-wrap reveal-left" aria-label="Store location map">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3773.9!2d72.823!3d18.944!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7d1c73a0b7d0f%3A0x!2sMarine+Drive%2C+Mumbai!5e0!3m2!1sen!2sin!4v1234567890"
+        loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        title="Whale's Watch store location"
+        allowfullscreen>
+      </iframe>
+    </div>
+    <div class="store-info reveal-right">
+      <h3>⌚ Whale's Watch Flagship</h3>
+      <div class="store-detail">
+        <div class="icon"><i class="fas fa-map-marker-alt" aria-hidden="true"></i></div>
+        <div class="info">
+          <strong>Address</strong>
+          <p>123 Marine Drive, Nariman Point<br>Mumbai, Maharashtra 400001<br>India</p>
+        </div>
+      </div>
+      <div class="store-detail">
+        <div class="icon"><i class="fas fa-clock" aria-hidden="true"></i></div>
+        <div class="info">
+          <strong>Opening Hours</strong>
+          <div class="hours-grid">
+            <span class="hours-row">Monday – Friday</span>
+            <span class="hours-row"><span>10:00 AM – 9:00 PM</span></span>
+            <span class="hours-row">Saturday</span>
+            <span class="hours-row"><span>10:00 AM – 8:00 PM</span></span>
+            <span class="hours-row">Sunday</span>
+            <span class="hours-row"><span style="color:var(--text-secondary);">Closed</span></span>
+          </div>
+        </div>
+      </div>
+      <div class="store-detail">
+        <div class="icon"><i class="fas fa-phone" aria-hidden="true"></i></div>
+        <div class="info">
+          <strong>Phone</strong>
+          <p><a href="tel:+919876543890" style="color:var(--gold);">+91 987 654 3890</a></p>
+        </div>
+      </div>
+      <div class="store-detail">
+        <div class="icon"><i class="fas fa-envelope" aria-hidden="true"></i></div>
+        <div class="info">
+          <strong>Email</strong>
+          <p><a href="mailto:whalewatch@gmail.com" style="color:var(--gold);">whalewatch@gmail.com</a></p>
+        </div>
+      </div>
+      <div class="store-detail">
+        <div class="icon"><i class="fas fa-subway" aria-hidden="true"></i></div>
+        <div class="info">
+          <strong>Nearest Metro</strong>
+          <p>Churchgate Station — 5 min walk<br>Marine Lines Station — 8 min walk</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="logo">⌚ Whale's Watch</div>
+      <p>India's premier destination for luxury timepieces. Authenticity, elegance, and excellence.</p>
+      <div class="social-links">
+        <a href="https://www.instagram.com/simplynallu?utm_source=qr&igsh=NjNmNTN1OWp5Y3M=" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+        <a href="mailto:whalewatch@gmail.com" class="social-link" aria-label="Email"><i class="fas fa-envelope" aria-hidden="true"></i></a>
+        <a href="tel:+919876543890" class="social-link" aria-label="Phone"><i class="fas fa-phone" aria-hidden="true"></i></a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Terms &amp; Conditions</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Brands</h4>
+      <ul>
+        <li><a href="products.html">Rolex</a></li>
+        <li><a href="products.html">Omega</a></li>
+        <li><a href="products.html">TAG Heuer</a></li>
+        <li><a href="products.html">Patek Philippe</a></li>
+        <li><a href="products.html">Tissot</a></li>
+        <li><a href="products.html">Seiko</a></li>
+      </ul>
+    </div>
+    <div class="footer-col footer-contact">
+      <h4>Contact Us</h4>
+      <p><i class="fas fa-phone" aria-hidden="true"></i> +91 987654389</p>
+      <p><i class="fas fa-envelope" aria-hidden="true"></i> whalewatch@gmail.com</p>
+      <p><i class="fas fa-map-marker-alt" aria-hidden="true"></i> 123 Marine Drive, Mumbai 400001</p>
+    </div>
+  </div>
+  <div class="gradient-divider"></div>
+  <div class="footer-bottom"><p>© 2026 Whale's Watch. All rights reserved.</p></div>
+</footer>
+
+<div id="toast-container" aria-live="polite"></div>
+<button id="back-to-top" aria-label="Back to top"><i class="fas fa-chevron-up" aria-hidden="true"></i></button>
+<script src="js/main.js" defer></script>
+</body>
+</html>
