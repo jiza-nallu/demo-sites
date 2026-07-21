@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign In — Whale's Watch</title>
+  <meta name="description" content="Sign in to your Whale's Watch account to access your orders, wishlist, and exclusive member offers.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>⌚</text></svg>">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body data-page="signin">
+
+<div id="loading-screen">
+  <div class="loader-logo">⌚ WHALE'S WATCH</div>
+  <div class="loader-bar"><div class="loader-progress"></div></div>
+</div>
+<div id="page-transition"></div>
+<canvas id="bg-canvas" style="position:fixed;inset:0;z-index:0;pointer-events:none;opacity:0.5;"></canvas>
+
+<!-- Minimal Nav -->
+<nav id="navbar" aria-label="Main Navigation">
+  <a href="index.html" class="nav-logo">
+    <div class="logo-icon">⌚</div>
+    <div>
+      <span class="logo-text">Whale's Watch</span>
+      <span class="logo-sub">LUXURY TIMEPIECES</span>
+    </div>
+  </a>
+  <ul class="nav-links" id="nav-links-list" style="margin-left:auto;">
+    <li><a href="index.html"><i class="fas fa-home" aria-hidden="true"></i> Home</a></li>
+    <li><a href="products.html"><i class="fas fa-watch" aria-hidden="true"></i> Products</a></li>
+    <li><a href="signup.html" class="nav-btn-signup">Sign Up</a></li>
+  </ul>
+  <div class="nav-utils">
+    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<!-- SIGN IN PAGE -->
+<main class="auth-page" aria-label="Sign In">
+  <div class="auth-card reveal">
+    <div class="auth-logo">
+      <div class="brand">⌚ Whale's Watch</div>
+      <div class="sub">LUXURY TIMEPIECES</div>
+    </div>
+
+    <h1 class="sr-only">Sign In to Whale's Watch</h1>
+    <h2>Welcome Back</h2>
+    <p class="auth-sub">Sign in to your account to continue your luxury journey.</p>
+
+    <form id="signin-form" novalidate aria-label="Sign in form">
+      <div class="form-group">
+        <label for="signin-email">Email Address</label>
+        <input type="email" id="signin-email" name="email" placeholder="john@example.com" required autocomplete="email">
+      </div>
+      <div class="form-group">
+        <label for="signin-password">Password</label>
+        <input type="password" id="signin-password" name="password" placeholder="Your password" required autocomplete="current-password" minlength="6">
+      </div>
+      <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:20px;font-size:0.83rem;">
+        <label style="display:flex;align-items:center;gap:6px;cursor:pointer;color:var(--text-secondary);">
+          <input type="checkbox" style="accent-color:var(--gold);" id="remember-me"> Remember me
+        </label>
+        <a href="#" style="color:var(--gold);font-weight:500;">Forgot Password?</a>
+      </div>
+      <button type="submit" class="form-submit" style="margin-bottom:0;">
+        <span>Sign In</span>
+        <i class="fas fa-sign-in-alt" aria-hidden="true"></i>
+      </button>
+    </form>
+
+    <div class="auth-divider">or continue with</div>
+
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:16px;">
+      <button style="display:flex;align-items:center;justify-content:center;gap:8px;padding:11px;background:var(--bg-glass);border:1px solid var(--border-glass);border-radius:10px;font-size:0.88rem;color:var(--text-primary);transition:var(--transition);cursor:pointer;" onclick="showToast('Google sign-in coming soon!','info')">
+        <i class="fab fa-google" style="color:#ea4335;" aria-hidden="true"></i> Google
+      </button>
+      <button style="display:flex;align-items:center;justify-content:center;gap:8px;padding:11px;background:var(--bg-glass);border:1px solid var(--border-glass);border-radius:10px;font-size:0.88rem;color:var(--text-primary);transition:var(--transition);cursor:pointer;" onclick="showToast('Facebook sign-in coming soon!','info')">
+        <i class="fab fa-facebook" style="color:#1877f2;" aria-hidden="true"></i> Facebook
+      </button>
+    </div>
+
+    <div class="auth-switch">
+      Don't have an account? <a href="signup.html">Create Account</a>
+    </div>
+  </div>
+</main>
+
+<div id="toast-container" aria-live="polite"></div>
+<script src="js/main.js" defer></script>
+</body>
+</html>

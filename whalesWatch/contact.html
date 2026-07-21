@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us — Whale's Watch | Get In Touch</title>
+  <meta name="description" content="Contact Whale's Watch — India's luxury watch store. Reach us via Instagram, phone, or email. We'd love to help you find your perfect timepiece.">
+  <meta property="og:title" content="Contact — Whale's Watch">
+  <meta property="og:description" content="Get in touch with our luxury watch experts.">
+  <meta property="og:image" content="images/hero_watches.jpg">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>⌚</text></svg>">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+</head>
+<body data-page="contact">
+
+<div id="loading-screen">
+  <div class="loader-logo">⌚ WHALE'S WATCH</div>
+  <div class="loader-bar"><div class="loader-progress"></div></div>
+</div>
+<div id="scroll-progress"></div>
+<div id="page-transition"></div>
+<canvas id="bg-canvas" style="position:fixed;inset:0;z-index:0;pointer-events:none;opacity:0.4;"></canvas>
+
+<!-- NAVIGATION -->
+<nav id="navbar" aria-label="Main Navigation">
+  <a href="index.html" class="nav-logo">
+    <div class="logo-icon">⌚</div>
+    <div>
+      <span class="logo-text">Whale's Watch</span>
+      <span class="logo-sub">LUXURY TIMEPIECES</span>
+    </div>
+  </a>
+  <div class="nav-search">
+    <input type="search" placeholder="Search watches..." aria-label="Search watches">
+    <i class="fas fa-search search-icon" aria-hidden="true"></i>
+  </div>
+  <ul class="nav-links" id="nav-links-list">
+    <li><a href="index.html"><i class="fas fa-home" aria-hidden="true"></i> Home</a></li>
+    <li><a href="products.html"><i class="fas fa-watch" aria-hidden="true"></i> Products</a></li>
+    <li><a href="about.html"><i class="fas fa-info-circle" aria-hidden="true"></i> About</a></li>
+    <li><a href="contact.html" class="active"><i class="fas fa-envelope" aria-hidden="true"></i> Contact</a></li>
+    <li><a href="signin.html" class="nav-btn-signin">Sign In</a></li>
+    <li><a href="signup.html" class="nav-btn-signup">Sign Up</a></li>
+  </ul>
+  <div class="nav-utils">
+    <button class="nav-icon-btn" aria-label="Wishlist"><i class="fas fa-heart" aria-hidden="true"></i><span class="nav-badge" id="wish-badge">0</span></button>
+    <button class="nav-icon-btn" aria-label="Cart"><i class="fas fa-shopping-bag" aria-hidden="true"></i><span class="nav-badge" id="cart-badge">0</span></button>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<!-- CONTACT HERO -->
+<section class="contact-hero" aria-label="Contact Page Hero">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="index.html">Home</a>
+    <span class="sep" aria-hidden="true">›</span>
+    <span aria-current="page">Contact Us</span>
+  </nav>
+  <h1 class="section-title reveal">Get In <span class="accent">Touch</span></h1>
+  <p class="section-subtitle reveal">Our watch experts are ready to help you discover your perfect timepiece. Reach out through any of our channels.</p>
+</section>
+
+<!-- CONTACT CONTENT -->
+<div class="contact-grid">
+  <!-- Contact Cards -->
+  <div class="contact-cards" aria-label="Contact options">
+    <a href="https://www.instagram.com/simplynallu?utm_source=qr&igsh=NjNmNTN1OWp5Y3M=" target="_blank" rel="noopener noreferrer" class="contact-card reveal" aria-label="Visit our Instagram">
+      <div class="contact-card-icon" style="color:#e1306c;font-size:1.8rem;">
+        <i class="fab fa-instagram" aria-hidden="true"></i>
+      </div>
+      <div class="contact-card-info">
+        <h4>Instagram</h4>
+        <p>@simplynallu</p>
+        <p style="font-size:0.78rem;color:rgba(138,134,128,0.6);margin-top:4px;">Follow us for new arrivals & offers</p>
+      </div>
+      <i class="fas fa-external-link-alt" style="color:var(--text-secondary);font-size:0.8rem;margin-left:auto;" aria-hidden="true"></i>
+    </a>
+
+    <a href="tel:+919876543890" class="contact-card reveal reveal-delay-1" aria-label="Call us">
+      <div class="contact-card-icon" style="color:#4ade80;font-size:1.8rem;">
+        <i class="fas fa-phone-alt" aria-hidden="true"></i>
+      </div>
+      <div class="contact-card-info">
+        <h4>Phone</h4>
+        <p>+91 987 654 3890</p>
+        <p style="font-size:0.78rem;color:rgba(138,134,128,0.6);margin-top:4px;">Mon–Sat: 10AM – 9PM IST</p>
+      </div>
+      <i class="fas fa-arrow-right" style="color:var(--text-secondary);font-size:0.8rem;margin-left:auto;" aria-hidden="true"></i>
+    </a>
+
+    <a href="mailto:whalewatch@gmail.com" class="contact-card reveal reveal-delay-2" aria-label="Send us an email">
+      <div class="contact-card-icon" style="color:var(--gold);font-size:1.8rem;">
+        <i class="fas fa-envelope" aria-hidden="true"></i>
+      </div>
+      <div class="contact-card-info">
+        <h4>Email</h4>
+        <p>whalewatch@gmail.com</p>
+        <p style="font-size:0.78rem;color:rgba(138,134,128,0.6);margin-top:4px;">Response within 24 hours</p>
+      </div>
+      <i class="fas fa-arrow-right" style="color:var(--text-secondary);font-size:0.8rem;margin-left:auto;" aria-hidden="true"></i>
+    </a>
+
+    <!-- Floating Info Card -->
+    <div class="contact-card reveal reveal-delay-3" style="cursor:default;">
+      <div class="contact-card-icon" style="color:var(--cyan-glow);font-size:1.8rem;">
+        <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+      </div>
+      <div class="contact-card-info">
+        <h4>Visit Our Store</h4>
+        <p>123 Marine Drive, Mumbai</p>
+        <p style="font-size:0.78rem;color:rgba(138,134,128,0.6);margin-top:4px;">Maharashtra 400001, India</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Contact Form -->
+  <div class="reveal-right">
+    <form class="contact-form" id="contact-form" novalidate aria-label="Contact form">
+      <h3>Send Us a <span style="color:var(--gold);">Message</span></h3>
+      <div class="form-group">
+        <label for="contact-name">Your Name</label>
+        <input type="text" id="contact-name" name="name" placeholder="John Doe" required autocomplete="name">
+      </div>
+      <div class="form-group">
+        <label for="contact-email">Email Address</label>
+        <input type="email" id="contact-email" name="email" placeholder="john@example.com" required autocomplete="email">
+      </div>
+      <div class="form-group">
+        <label for="contact-phone">Phone (Optional)</label>
+        <input type="tel" id="contact-phone" name="phone" placeholder="+91 98765 43210" autocomplete="tel">
+      </div>
+      <div class="form-group">
+        <label for="contact-subject">Subject</label>
+        <input type="text" id="contact-subject" name="subject" placeholder="Inquiry about Rolex Submariner">
+      </div>
+      <div class="form-group">
+        <label for="contact-message">Message</label>
+        <textarea id="contact-message" name="message" rows="5" placeholder="Tell us about your requirements, the watch you're looking for, or any questions you have..." required></textarea>
+      </div>
+      <button type="submit" class="form-submit" id="contact-submit">
+        <span>Send Message</span>
+        <i class="fas fa-paper-plane" aria-hidden="true"></i>
+      </button>
+    </form>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="logo">⌚ Whale's Watch</div>
+      <p>India's premier destination for luxury timepieces. Authenticity, elegance, and excellence.</p>
+      <div class="social-links">
+        <a href="https://www.instagram.com/simplynallu?utm_source=qr&igsh=NjNmNTN1OWp5Y3M=" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+        <a href="mailto:whalewatch@gmail.com" class="social-link" aria-label="Email"><i class="fas fa-envelope" aria-hidden="true"></i></a>
+        <a href="tel:+919876543890" class="social-link" aria-label="Phone"><i class="fas fa-phone" aria-hidden="true"></i></a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Terms &amp; Conditions</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Brands</h4>
+      <ul>
+        <li><a href="products.html">Rolex</a></li>
+        <li><a href="products.html">Omega</a></li>
+        <li><a href="products.html">TAG Heuer</a></li>
+        <li><a href="products.html">Patek Philippe</a></li>
+        <li><a href="products.html">Tissot</a></li>
+        <li><a href="products.html">Seiko</a></li>
+      </ul>
+    </div>
+    <div class="footer-col footer-contact">
+      <h4>Contact Us</h4>
+      <p><i class="fas fa-phone" aria-hidden="true"></i> +91 987654389</p>
+      <p><i class="fas fa-envelope" aria-hidden="true"></i> whalewatch@gmail.com</p>
+      <p><i class="fas fa-map-marker-alt" aria-hidden="true"></i> 123 Marine Drive, Mumbai 400001</p>
+    </div>
+  </div>
+  <div class="gradient-divider"></div>
+  <div class="footer-bottom"><p>© 2026 Whale's Watch. All rights reserved.</p></div>
+</footer>
+
+<div id="toast-container" aria-live="polite"></div>
+<button id="back-to-top" aria-label="Back to top"><i class="fas fa-chevron-up" aria-hidden="true"></i></button>
+<script src="js/main.js" defer></script>
+</body>
+</html>
